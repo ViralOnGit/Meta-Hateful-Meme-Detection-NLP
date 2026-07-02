@@ -18,14 +18,6 @@ The report material in `outputs/evaluation/` highlights the main modeling priori
 - AUROC as the primary metric, with accuracy and F1 also tracked
 - inspection of confounders, duplicates, OCR quality, and leakage risks
 
-## Reports
-
-The repository includes several report-style artifacts that document the project framing and results:
-
-- `outputs/evaluation/notebooks_00_04_deep_guide.pdf` and `.tex` provide a detailed guide for the early notebooks and explain the dataset, metrics, and design choices.
-- `phase1_report.pdf` captures an earlier project report.
-- `report_with_links (1).pdf` is another report artifact included in the workspace.
-- `1-s2.0-S0952197623011752-main.txt` and `1-s2.0-S2666827025000301-main.txt` are paper extracts used as background references for multimodal hate speech detection.
 
 ## Outputs
 
